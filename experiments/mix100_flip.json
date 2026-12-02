@@ -1,0 +1,10 @@
+{
+  "note": "Thêm lật ngang cho cấu hình 100 ảnh mô phỏng để kiểm tra augmentation đơn giản.",
+  "real": 1,
+  "synth": {"count": 100, "night": 0},
+  "augment": {"fliplr": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

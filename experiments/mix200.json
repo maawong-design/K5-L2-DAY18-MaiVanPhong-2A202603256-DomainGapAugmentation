@@ -1,0 +1,10 @@
+{
+  "note": "Thêm 200 ảnh mô phỏng vào 30 ảnh thật để đo tác động của việc trộn miền.",
+  "real": 1,
+  "synth": {"count": 200, "night": 0},
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
